@@ -1,2 +1,2 @@
 # Site Url
-https://samgnjihia.github.io/personal-blog-website/blog.html
+https://samgnjihia.github.io/personal-blog-website/index.html
